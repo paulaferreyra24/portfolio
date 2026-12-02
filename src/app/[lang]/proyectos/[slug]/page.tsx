@@ -5,6 +5,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArchitectureDiagram } from "@/components/ArchitectureDiagram";
 import { BrowserFrame } from "@/components/BrowserFrame";
+import { CountUp } from "@/components/CountUp";
+import { WordReveal } from "@/components/WordReveal";
 import { PaymentFlow } from "@/components/PaymentFlow";
 import { ProjectLinks } from "@/components/ProjectsSection";
 import { Reveal } from "@/components/Reveal";
@@ -92,7 +94,9 @@ export default async function CaseStudy({
             />
             {project.role[lang]} · {project.year}
           </p>
-          <h1 className="text-4xl font-semibold md:text-5xl">{project.name}</h1>
+          <h1 className="text-4xl font-semibold md:text-5xl">
+            <WordReveal text={project.name} />
+          </h1>
           <p className="max-w-2xl text-lg text-pretty text-muted">
             {project.tagline[lang]}
           </p>
@@ -129,7 +133,7 @@ export default async function CaseStudy({
                 className="font-display text-3xl font-semibold"
                 style={{ color: project.color }}
               >
-                {r.value}
+                <CountUp value={r.value} />
               </p>
               <p className="mt-1 text-sm text-pretty text-muted">
                 {r.label[lang]}

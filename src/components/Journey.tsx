@@ -1,6 +1,7 @@
 import { copy } from "@/content/site";
 import type { Locale } from "@/i18n";
 import { Reveal } from "./Reveal";
+import { WordReveal } from "./WordReveal";
 
 export function Journey({ lang }: { lang: Locale }) {
   const j = copy.journey;
@@ -14,7 +15,7 @@ export function Journey({ lang }: { lang: Locale }) {
           {j.eyebrow[lang]}
         </p>
         <h2 className="mt-2 text-3xl font-semibold md:text-4xl">
-          {j.title[lang]}
+          <WordReveal text={j.title[lang]} />
         </h2>
       </Reveal>
       <ol className="relative mt-10 border-l border-line pl-8">

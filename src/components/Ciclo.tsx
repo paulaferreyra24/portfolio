@@ -4,6 +4,7 @@ import { useSafeReducedMotion } from "@/lib/motion";
 import { motion, useScroll, useSpring } from "motion/react";
 import { useRef } from "react";
 import { copy } from "@/content/site";
+import { WordReveal } from "./WordReveal";
 import type { Locale } from "@/i18n";
 
 /** The six stages of building a system; the line fills as you scroll. */
@@ -26,8 +27,7 @@ export function Ciclo({ lang }: { lang: Locale }) {
               {a.eyebrow[lang]}
             </p>
             <h2 className="mt-2 text-3xl font-semibold text-balance md:text-4xl">
-              {a.title[lang]}{" "}
-              <span className="text-muted">{a.titleMuted[lang]}</span>
+              <WordReveal text={a.title[lang]} muted={a.titleMuted[lang]} />
             </h2>
             <p className="mt-4 max-w-md text-pretty text-muted">
               {a.intro[lang]}

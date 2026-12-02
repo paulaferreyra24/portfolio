@@ -2,6 +2,7 @@ import Link from "next/link";
 import { copy, profile } from "@/content/site";
 import type { Locale } from "@/i18n";
 import { Reveal } from "./Reveal";
+import { WordReveal } from "./WordReveal";
 
 export function Contact({ lang }: { lang: Locale }) {
   const c = copy.contact;
@@ -21,7 +22,7 @@ export function Contact({ lang }: { lang: Locale }) {
               {c.eyebrow[lang]}
             </p>
             <h2 className="mt-3 max-w-2xl text-3xl font-semibold text-balance md:text-5xl">
-              {c.title[lang]}
+              <WordReveal text={c.title[lang]} />
             </h2>
             <p className="mt-4 max-w-xl text-muted">{c.body[lang]}</p>
             <div className="mt-8 flex flex-wrap gap-3 text-sm">
