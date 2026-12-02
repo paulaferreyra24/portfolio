@@ -14,7 +14,7 @@ export function Stats({ lang }: { lang: Locale }) {
               key={s.value + i}
               className={`p-6 ${i % 2 === 1 ? "border-l border-line" : ""} ${i >= 2 ? "border-t border-line md:border-t-0" : ""} ${i === 2 ? "md:border-l" : ""}`}
             >
-              <p className="font-display text-4xl font-semibold text-coral">
+              <p className="font-display text-4xl font-semibold text-highlight">
                 {s.value}
               </p>
               <p className="mt-1 text-sm text-pretty text-muted">

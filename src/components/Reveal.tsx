@@ -1,6 +1,7 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { useSafeReducedMotion } from "@/lib/motion";
+import { motion } from "motion/react";
 import type { ReactNode } from "react";
 
 export function Reveal({
@@ -12,7 +13,7 @@ export function Reveal({
   delay?: number;
   className?: string;
 }) {
-  const reduce = useReducedMotion();
+  const reduce = useSafeReducedMotion();
   return (
     <motion.div
       className={className}

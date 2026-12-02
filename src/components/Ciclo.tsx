@@ -1,6 +1,7 @@
 "use client";
 
-import { motion, useReducedMotion, useScroll, useSpring } from "motion/react";
+import { useSafeReducedMotion } from "@/lib/motion";
+import { motion, useScroll, useSpring } from "motion/react";
 import { useRef } from "react";
 import { copy } from "@/content/site";
 import type { Locale } from "@/i18n";
@@ -8,7 +9,7 @@ import type { Locale } from "@/i18n";
 /** The six stages of building a system; the line fills as you scroll. */
 export function Ciclo({ lang }: { lang: Locale }) {
   const a = copy.approach;
-  const reduce = useReducedMotion();
+  const reduce = useSafeReducedMotion();
   const list = useRef<HTMLOListElement>(null);
   const { scrollYProgress } = useScroll({
     target: list,
@@ -21,7 +22,7 @@ export function Ciclo({ lang }: { lang: Locale }) {
       <div className="grid gap-12 lg:grid-cols-5">
         <div className="lg:col-span-2">
           <div className="lg:sticky lg:top-28">
-            <p className="font-mono text-xs tracking-wider text-coral uppercase">
+            <p className="font-mono text-xs tracking-wider text-highlight uppercase">
               {a.eyebrow[lang]}
             </p>
             <h2 className="mt-2 text-3xl font-semibold text-balance md:text-4xl">
@@ -41,7 +42,7 @@ export function Ciclo({ lang }: { lang: Locale }) {
           />
           <motion.span
             aria-hidden
-            className="absolute top-2 bottom-2 left-[15px] w-px origin-top bg-gradient-to-b from-accent to-coral"
+            className="absolute top-2 bottom-2 left-[15px] w-px origin-top bg-gradient-to-b from-accent to-highlight"
             style={{ scaleY: reduce ? 1 : progress }}
           />
           {a.steps.map((s, i) => (

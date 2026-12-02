@@ -1,11 +1,7 @@
 "use client";
 
-import {
-  AnimatePresence,
-  motion,
-  useInView,
-  useReducedMotion,
-} from "motion/react";
+import { useSafeReducedMotion } from "@/lib/motion";
+import { AnimatePresence, motion, useInView } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/i18n";
 
@@ -70,7 +66,7 @@ const H = 58;
 export function PaymentFlow({ lang }: { lang: Locale }) {
   const ui = UI[lang];
   const pasos = PASOS[lang];
-  const reduce = useReducedMotion();
+  const reduce = useSafeReducedMotion();
   const ref = useRef<HTMLDivElement>(null);
   const visible = useInView(ref, { margin: "-80px" });
   const [paso, setPaso] = useState(0);

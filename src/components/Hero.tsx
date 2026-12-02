@@ -19,10 +19,10 @@ export function Hero({ lang }: { lang: Locale }) {
       <div className="mx-auto grid max-w-6xl gap-4 px-5 pt-28 pb-12 md:grid-cols-6">
         <SpotlightCard className="p-7 md:col-span-4 md:p-9">
           <div className="flex h-full flex-col justify-between gap-8">
-            <div className="inline-flex w-fit items-center gap-2 rounded-full border border-coral/30 bg-coral-dim/60 px-3 py-1 text-xs text-coral">
+            <div className="inline-flex w-fit items-center gap-2 rounded-full border border-highlight/30 bg-highlight-dim/60 px-3 py-1 text-xs text-highlight">
               <span className="relative flex size-2">
-                <span className="absolute inline-flex size-full animate-ping rounded-full bg-coral opacity-60" />
-                <span className="relative inline-flex size-2 rounded-full bg-coral" />
+                <span className="absolute inline-flex size-full animate-ping rounded-full bg-highlight opacity-60" />
+                <span className="relative inline-flex size-2 rounded-full bg-highlight" />
               </span>
               {h.badge[lang]}
             </div>
@@ -42,7 +42,7 @@ export function Hero({ lang }: { lang: Locale }) {
             <div className="flex flex-wrap gap-3 text-sm">
               <Link
                 href="#proyectos"
-                className="rounded-lg bg-coral px-4 py-2 font-medium text-bg transition hover:brightness-110"
+                className="rounded-lg bg-highlight px-4 py-2 font-medium text-bg transition hover:brightness-110"
               >
                 {h.ctaProjects[lang]}
               </Link>

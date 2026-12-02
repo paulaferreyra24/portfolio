@@ -93,7 +93,7 @@ export function ProjectsSection({ lang }: { lang: Locale }) {
       className="mx-auto max-w-6xl scroll-mt-20 px-5 py-20"
     >
       <Reveal>
-        <p className="font-mono text-xs tracking-wider text-coral uppercase">
+        <p className="font-mono text-xs tracking-wider text-highlight uppercase">
           {c.eyebrow[lang]}
         </p>
         <h2 className="mt-2 text-3xl font-semibold md:text-4xl">

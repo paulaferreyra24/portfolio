@@ -1,9 +1,8 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useSafeReducedMotion } from "@/lib/motion";
+import { useEffect, useState } from "react";
 
-const noop = () => () => {};
-import { useReducedMotion } from "motion/react";
 import type { Locale } from "@/i18n";
 
 const LINES: Record<Locale, { cmd: string; out: string }[]> = {
@@ -35,15 +34,7 @@ const LINES: Record<Locale, { cmd: string; out: string }[]> = {
 
 export function Terminal({ lang }: { lang: Locale }) {
   const LINEAS = LINES[lang];
-  const prefersReduced = useReducedMotion();
-  // The server cannot know the user's motion preference: render the animated start on both
-  // sides, and only then honour "reduce motion" (avoids a hydration mismatch).
-  const hydrated = useSyncExternalStore(
-    noop,
-    () => true,
-    () => false,
-  );
-  const reduce = hydrated && prefersReduced;
+  const reduce = useSafeReducedMotion();
   const [lineaAnimada, setLinea] = useState(0);
   const [chars, setChars] = useState(0);
   const linea = reduce ? LINEAS.length : lineaAnimada;
@@ -75,7 +66,7 @@ export function Terminal({ lang }: { lang: Locale }) {
           return (
             <div key={l.cmd}>
               <div>
-                <span className="text-coral">❯</span>{" "}
+                <span className="text-highlight">❯</span>{" "}
                 {escribiendo ? l.cmd.slice(0, chars) : l.cmd}
                 {escribiendo && (
                   <span className="ml-0.5 inline-block h-4 w-2 translate-y-0.5 animate-pulse bg-fg" />
@@ -87,7 +78,7 @@ export function Terminal({ lang }: { lang: Locale }) {
         })}
         {linea >= LINEAS.length && (
           <div>
-            <span className="text-coral">❯</span>{" "}
+            <span className="text-highlight">❯</span>{" "}
             <span className="inline-block h-4 w-2 translate-y-0.5 animate-pulse bg-fg" />
           </div>
         )}
