@@ -8,6 +8,7 @@ import { ArchitectureDiagram } from "./ArchitectureDiagram";
 import { BrowserFrame } from "./BrowserFrame";
 import { PaymentFlow } from "./PaymentFlow";
 import { Reveal } from "./Reveal";
+import { WordReveal } from "./WordReveal";
 import { SpotlightCard } from "./SpotlightCard";
 import { TechChip } from "./TechIcon";
 
@@ -97,8 +98,7 @@ export function ProjectsSection({ lang }: { lang: Locale }) {
           {c.eyebrow[lang]}
         </p>
         <h2 className="mt-2 text-3xl font-semibold md:text-4xl">
-          {c.title[lang]}{" "}
-          <span className="text-muted">{c.titleMuted[lang]}</span>
+          <WordReveal text={c.title[lang]} muted={c.titleMuted[lang]} />
         </h2>
       </Reveal>
 
@@ -124,7 +124,7 @@ export function ProjectsSection({ lang }: { lang: Locale }) {
 
       <div className="mt-4 grid gap-4 lg:grid-cols-2">
         {main.map((p, i) => (
-          <SpotlightCard key={p.slug} className="p-6" delay={i * 0.1}>
+          <SpotlightCard key={p.slug} className="p-6" delay={i * 0.1} tilt>
             <div className="flex h-full flex-col gap-5">
               <Visual project={p} lang={lang} />
               <Header project={p} lang={lang} />
@@ -143,7 +143,7 @@ export function ProjectsSection({ lang }: { lang: Locale }) {
       </div>
 
       {small.map((p) => (
-        <SpotlightCard key={p.slug} className="mt-4 p-6">
+        <SpotlightCard key={p.slug} className="mt-4 p-6" tilt>
           <div className="grid items-center gap-6 md:grid-cols-[1fr_auto]">
             <div className="space-y-3">
               <Header project={p} lang={lang} />

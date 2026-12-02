@@ -37,15 +37,7 @@ export function ArchitectureDiagram({
     >
       {project.architecture.map((col, i) => (
         <Fragment key={col.label.es}>
-          {i > 0 && !compact && (
-            <span
-              aria-hidden
-              className="self-center text-lg text-muted md:rotate-0"
-            >
-              <span className="hidden md:inline">→</span>
-              <span className="md:hidden">↓</span>
-            </span>
-          )}
+          {i > 0 && !compact && <FlowArrow color={project.color} index={i} />}
           <div className="flex-1 rounded-lg border border-line bg-panel p-3">
             <p
               className="font-mono text-[10px] tracking-wider uppercase"
@@ -67,5 +59,38 @@ export function ArchitectureDiagram({
         </Fragment>
       ))}
     </div>
+  );
+}
+
+/** An arrow with a packet travelling along it: across on wide screens, down on phones. */
+function FlowArrow({ color, index }: { color: string; index: number }) {
+  const delay = { animationDelay: `${index * 0.35}s` };
+  return (
+    <span
+      aria-hidden
+      className="flex shrink-0 items-center justify-center self-center"
+    >
+      <span className="relative hidden h-px w-8 bg-line md:block">
+        <span
+          className="absolute top-1/2 left-0 size-1.5 rounded-full opacity-0 motion-safe:animate-[flow-x_1.6s_ease-in-out_infinite]"
+          style={{
+            backgroundColor: color,
+            boxShadow: `0 0 8px ${color}`,
+            ...delay,
+          }}
+        />
+      </span>
+      <span className="relative block h-6 w-px bg-line md:hidden">
+        <span
+          className="absolute top-0 left-1/2 size-1.5 rounded-full opacity-0 motion-safe:animate-[flow-y_1.6s_ease-in-out_infinite]"
+          style={{
+            backgroundColor: color,
+            boxShadow: `0 0 8px ${color}`,
+            ...delay,
+          }}
+        />
+      </span>
+      <span className="ml-0.5 hidden text-xs text-muted md:inline">›</span>
+    </span>
   );
 }

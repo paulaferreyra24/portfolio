@@ -74,3 +74,34 @@ h3 {
     scroll-behavior: auto;
   }
 }
+
+/* Packets travelling along architecture arrows (only with motion allowed: see motion-safe). */
+@keyframes flow-x {
+  from {
+    transform: translate(-8px, -50%);
+    opacity: 0;
+  }
+  20%,
+  80% {
+    opacity: 1;
+  }
+  to {
+    transform: translate(28px, -50%);
+    opacity: 0;
+  }
+}
+
+@keyframes flow-y {
+  from {
+    transform: translate(-50%, -8px);
+    opacity: 0;
+  }
+  20%,
+  80% {
+    opacity: 1;
+  }
+  to {
+    transform: translate(-50%, 24px);
+    opacity: 0;
+  }
+}

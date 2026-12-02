@@ -76,7 +76,6 @@ export function TechIcon({
   const icon = ICONS[tech];
   return (
     <svg
-      role="img"
       viewBox="0 0 24 24"
       width={size}
       height={size}

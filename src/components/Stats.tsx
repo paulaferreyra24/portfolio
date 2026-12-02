@@ -1,5 +1,6 @@
 import { copy } from "@/content/site";
 import type { Locale } from "@/i18n";
+import { CountUp } from "./CountUp";
 import { Reveal } from "./Reveal";
 import { TechIcon, techName } from "./TechIcon";
 
@@ -15,7 +16,7 @@ export function Stats({ lang }: { lang: Locale }) {
               className={`p-6 ${i % 2 === 1 ? "border-l border-line" : ""} ${i >= 2 ? "border-t border-line md:border-t-0" : ""} ${i === 2 ? "md:border-l" : ""}`}
             >
               <p className="font-display text-4xl font-semibold text-highlight">
-                {s.value}
+                <CountUp value={s.value} />
               </p>
               <p className="mt-1 text-sm text-pretty text-muted">
                 {s.label[lang]}
