@@ -10,7 +10,7 @@ export function Journey({ lang }: { lang: Locale }) {
       className="mx-auto max-w-6xl scroll-mt-20 px-5 py-20"
     >
       <Reveal>
-        <p className="font-mono text-xs tracking-wider text-coral uppercase">
+        <p className="font-mono text-xs tracking-wider text-highlight uppercase">
           {j.eyebrow[lang]}
         </p>
         <h2 className="mt-2 text-3xl font-semibold md:text-4xl">
@@ -25,11 +25,11 @@ export function Journey({ lang }: { lang: Locale }) {
           return (
             <li key={i} className="relative pb-8 last:pb-0">
               <span
-                className={`absolute top-1.5 -left-[37px] size-3 rounded-full border-2 ${last ? "border-coral bg-coral" : "border-accent bg-bg"}`}
+                className={`absolute top-1.5 -left-[37px] size-3 rounded-full border-2 ${last ? "border-highlight bg-highlight" : "border-accent bg-bg"}`}
               />
               <Reveal delay={Math.min(i * 0.05, 0.3)}>
                 <p
-                  className={`font-mono text-xs ${last ? "text-coral" : "text-accent"}`}
+                  className={`font-mono text-xs ${last ? "text-highlight" : "text-accent"}`}
                 >
                   {when}
                 </p>

@@ -1,11 +1,7 @@
 "use client";
 
-import {
-  motion,
-  useMotionTemplate,
-  useMotionValue,
-  useReducedMotion,
-} from "motion/react";
+import { useSafeReducedMotion } from "@/lib/motion";
+import { motion, useMotionTemplate, useMotionValue } from "motion/react";
 import type { MouseEvent, ReactNode } from "react";
 
 export function SpotlightCard({
@@ -17,7 +13,7 @@ export function SpotlightCard({
   className?: string;
   delay?: number;
 }) {
-  const reduce = useReducedMotion();
+  const reduce = useSafeReducedMotion();
   const x = useMotionValue(-400);
   const y = useMotionValue(-400);
   const fondo = useMotionTemplate`radial-gradient(360px circle at ${x}px ${y}px, rgb(167 139 250 / 0.12), transparent 70%)`;

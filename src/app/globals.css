@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Violet base with a warm coral accent: coral marks actions and highlights. */
+  /* Violet base with an emerald highlight: it marks actions, numbers and what is live. */
   --color-bg: #0f0a1a;
   --color-panel: #171026;
   --color-raised: #1e1532;
@@ -10,8 +10,8 @@
   --color-muted: #a99fc0;
   --color-accent: #a78bfa;
   --color-accent-dim: #2a1a4d;
-  --color-coral: #ff8a65;
-  --color-coral-dim: #3b1f1c;
+  --color-highlight: #34d399;
+  --color-highlight-dim: #0f2e24;
   --font-sans: var(--font-geist-sans);
   --font-display: var(--font-space-grotesk);
   --font-mono: var(--font-geist-mono);
@@ -35,7 +35,7 @@ h3 {
 }
 
 ::selection {
-  background: var(--color-coral);
+  background: var(--color-highlight);
   color: var(--color-bg);
 }
 
@@ -47,7 +47,7 @@ h3 {
   mask-image: radial-gradient(ellipse at top, black 30%, transparent 75%);
 }
 
-/* Soft colour behind the hero: violet and coral, so the page is not monochrome. */
+/* Soft colour behind the hero: violet and emerald, so the page is not monochrome. */
 .glow {
   background:
     radial-gradient(
@@ -57,13 +57,13 @@ h3 {
     ),
     radial-gradient(
       32rem 20rem at 90% 10%,
-      rgb(255 138 101 / 0.12),
+      rgb(52 211 153 / 0.12),
       transparent 70%
     );
 }
 
 .text-gradient {
-  background: linear-gradient(90deg, #c4b5fd, #ff8a65);
+  background: linear-gradient(90deg, #c4b5fd, #34d399);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

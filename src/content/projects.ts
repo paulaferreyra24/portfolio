@@ -172,7 +172,7 @@ export const projects: Project[] = [
   {
     slug: "pulso",
     name: "Pulso",
-    color: "#34d399",
+    color: "#f472b6", // pink: a heartbeat, and distinct from the emerald highlight
     year: "2026",
     tagline: {
       es: "Monitoreo de disponibilidad con números honestos y páginas de estado públicas",

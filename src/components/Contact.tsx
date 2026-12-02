@@ -17,7 +17,7 @@ export function Contact({ lang }: { lang: Locale }) {
             className="glow pointer-events-none absolute inset-0"
           />
           <div className="relative">
-            <p className="font-mono text-xs tracking-wider text-coral uppercase">
+            <p className="font-mono text-xs tracking-wider text-highlight uppercase">
               {c.eyebrow[lang]}
             </p>
             <h2 className="mt-3 max-w-2xl text-3xl font-semibold text-balance md:text-5xl">
@@ -27,7 +27,7 @@ export function Contact({ lang }: { lang: Locale }) {
             <div className="mt-8 flex flex-wrap gap-3 text-sm">
               <Link
                 href={`mailto:${profile.email}`}
-                className="rounded-lg bg-coral px-5 py-2.5 font-medium text-bg transition hover:brightness-110"
+                className="rounded-lg bg-highlight px-5 py-2.5 font-medium text-bg transition hover:brightness-110"
               >
                 {profile.email}
               </Link>

@@ -18,7 +18,7 @@ export function Footer({ lang }: { lang: Locale }) {
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-10 text-sm md:flex-row md:items-center md:justify-between">
         <div>
           <p className="font-display text-base font-semibold">
-            Paula Ferreyra<span className="text-coral">.</span>
+            Paula Ferreyra<span className="text-highlight">.</span>
           </p>
           <p className="mt-1 text-muted">
             {profile.location[lang]} · {copy.footer.made[lang]}
@@ -30,7 +30,7 @@ export function Footer({ lang }: { lang: Locale }) {
               <Link
                 href={l.href}
                 target={l.href.startsWith("http") ? "_blank" : undefined}
-                className="transition hover:text-coral"
+                className="transition hover:text-highlight"
               >
                 {l.label}
               </Link>

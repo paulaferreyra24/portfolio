@@ -42,7 +42,7 @@ function Section({
   return (
     <Reveal>
       <section className="border-t border-line py-10">
-        <h2 className="font-mono text-xs tracking-wider text-coral uppercase">
+        <h2 className="font-mono text-xs tracking-wider text-highlight uppercase">
           {title}
         </h2>
         <div className="mt-5">{children}</div>

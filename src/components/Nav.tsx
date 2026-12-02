@@ -33,7 +33,7 @@ export function Nav({ lang }: { lang: Locale }) {
           href={home}
           className="font-display text-base font-semibold tracking-tight"
         >
-          paula<span className="text-coral">.</span>ferreyra
+          paula<span className="text-highlight">.</span>ferreyra
         </Link>
         <div className="flex items-center gap-5 text-muted">
           <div className="hidden gap-5 md:flex">
@@ -57,7 +57,9 @@ export function Nav({ lang }: { lang: Locale }) {
                 href={switchLocalePath(path, l)}
                 aria-current={l === lang ? "true" : undefined}
                 className={`rounded-full px-2.5 py-1 uppercase transition ${
-                  l === lang ? "bg-coral font-medium text-bg" : "hover:text-fg"
+                  l === lang
+                    ? "bg-highlight font-medium text-bg"
+                    : "hover:text-fg"
                 }`}
               >
                 {l}
@@ -67,7 +69,7 @@ export function Nav({ lang }: { lang: Locale }) {
         </div>
       </nav>
       <motion.div
-        className="h-px origin-left bg-coral"
+        className="h-px origin-left bg-highlight"
         style={{ scaleX: scrollYProgress }}
       />
     </header>
