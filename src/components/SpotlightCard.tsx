@@ -1,6 +1,11 @@
 "use client";
 
-import { motion, useMotionTemplate, useMotionValue, useReducedMotion } from "motion/react";
+import {
+  motion,
+  useMotionTemplate,
+  useMotionValue,
+  useReducedMotion,
+} from "motion/react";
 import type { MouseEvent, ReactNode } from "react";
 
 export function SpotlightCard({
