@@ -555,9 +555,18 @@ export const projects: Project[] = [
       en: "That in data work, how you validate matters as much as the model.",
     },
     stack: ["python", "airflow", "sklearn", "docker"],
-    shots: [],
+    shots: [
+      {
+        src: "/projects/cs2-app.png",
+        url: "franmanuel55.github.io/CS_Skins_app",
+        alt: {
+          es: "Aplicación del proyecto: precios de skins del AK-47 de más barato a más caro",
+          en: "The project's app: AK-47 skin prices from cheapest to most expensive",
+        },
+      },
+    ],
     repo: "https://github.com/FranManuel55/CS_Skins_app",
-    live: null,
+    live: "https://franmanuel55.github.io/CS_Skins_app/",
   },
 ];
 
