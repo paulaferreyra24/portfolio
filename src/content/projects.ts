@@ -50,7 +50,7 @@ export const projects: Project[] = [
       en: "A platform for Argentine small businesses that creates payment links, confirms payments on its own through MercadoPago and issues invoices with ARCA.",
     },
     problem: {
-      es: "Las PyMEs cobran por WhatsApp y concilian a mano: un pago confirmado tarde, duplicado o mal facturado es plata y un problema fiscal. El sistema tenía que automatizarlo sin perder trazabilidad.",
+      es: "Las PyMEs cobran por WhatsApp y concilian los pagos manualmente: un pago confirmado tarde, duplicado o mal facturado implica pérdidas económicas y riesgos fiscales. El sistema debía automatizar el proceso sin perder trazabilidad.",
       en: "Small businesses collect payments over WhatsApp and reconcile by hand: a late, duplicated or wrongly invoiced payment costs money and creates tax trouble. The system had to automate it without losing traceability.",
     },
     built: [
@@ -92,7 +92,7 @@ export const projects: Project[] = [
           en: "AI proposes, rules decide",
         },
         body: {
-          es: "Lo que toca plata o impuestos lo ejecuta código determinista y auditable; la IA solo interpreta texto.",
+          es: "Las operaciones con impacto económico o fiscal las ejecuta código determinista y auditable; la IA solo interpreta texto.",
           en: "Anything that touches money or taxes runs through deterministic, auditable code; AI only interprets text.",
         },
       },
@@ -150,8 +150,8 @@ export const projects: Project[] = [
       },
     ],
     learned: {
-      es: "Que probar es diseñar: escribir el caso de prueba antes de tocar el código me hizo encontrar el bug del link viejo, que ningún test unitario mostraba.",
-      en: "That testing is design: writing the test case before touching code is how I found the stale-link bug, which no unit test showed.",
+      es: "Que probar también es diseñar: escribir el caso de prueba antes de modificar el código me permitió detectar que los links de pago anteriores seguían activos, un error que ningún test unitario mostraba.",
+      en: "That testing is also design: writing the test case before changing the code is how I found that previous payment links stayed active, an error no unit test revealed.",
     },
     stack: [
       "python",
@@ -183,12 +183,12 @@ export const projects: Project[] = [
       en: "Personal project · from idea to deploy",
     },
     summary: {
-      es: "Chequea URLs cada minuto, abre un incidente solo cuando un servicio está caído de verdad, avisa por email o Telegram y publica una página de estado.",
+      es: "Verifica URLs cada minuto, abre un incidente solo cuando un servicio realmente no está disponible, notifica por email o Telegram y publica una página de estado.",
       en: "Checks URLs every minute, opens an incident only when a service is really down, alerts by email or Telegram and publishes a status page.",
     },
     problem: {
-      es: "Los equipos chicos se enteran de que su sitio se cayó cuando se queja un usuario. Los monitores gratuitos dan falsas alarmas o redondean el uptime para arriba.",
-      en: "Small teams learn their site is down when a user complains. Free monitors raise false alarms or round uptime up.",
+      es: "Los equipos pequeños suelen enterarse de que su sitio no está disponible cuando lo reporta un usuario. Los monitores gratuitos generan falsas alarmas o redondean el uptime hacia arriba.",
+      en: "Small teams often learn their site is down when a user reports it. Free monitors raise false alarms or round uptime up.",
     },
     built: [
       {
@@ -196,7 +196,7 @@ export const projects: Project[] = [
         en: "A pure domain with the incident state machine: N failures in a row open, M successes close, a single failure never alerts.",
       },
       {
-        es: "Un worker que toma los chequeos de PostgreSQL con SKIP LOCKED, sin colas extra; varios workers nunca chequean lo mismo dos veces.",
+        es: "Un worker que toma las verificaciones de PostgreSQL con SKIP LOCKED, sin colas adicionales; varios workers nunca procesan el mismo monitor dos veces.",
         en: "A worker that claims checks from PostgreSQL with SKIP LOCKED, no extra queue; several workers never check the same thing twice.",
       },
       {
@@ -289,8 +289,8 @@ export const projects: Project[] = [
       },
     ],
     learned: {
-      es: "Que correr el sistema encuentra lo que los tests no: el uptime contaba como “arriba” el tiempo antes del primer chequeo. Lo vi en la demo, lo reproduje en un test y lo corregí.",
-      en: "That running the system finds what tests miss: uptime counted the time before the first check as “up”. I saw it in the demo, reproduced it in a test and fixed it.",
+      es: "Que ejecutar el sistema revela lo que los tests no: el uptime contaba como disponible el tiempo previo a la primera verificación. Lo detecté al probar el sistema completo, lo reproduje en un test y lo corregí.",
+      en: "That running the system reveals what tests miss: uptime counted the time before the first check as available. I spotted it while running the full system, reproduced it in a test and fixed it.",
     },
     stack: [
       "python",
@@ -344,12 +344,12 @@ export const projects: Project[] = [
       en: "Personal project · browser game",
     },
     summary: {
-      es: "Un juego de física donde apuntás como con una gomera, los planetas curvan el tiro y la pelota cae en espiral en un agujero negro.",
+      es: "Un juego de física en el que se apunta como con una honda, los planetas curvan la trayectoria y la pelota cae en espiral en un agujero negro.",
       en: "A physics game where you aim like a slingshot, planets bend the shot and the ball spirals into a black hole.",
     },
     problem: {
-      es: "Quería un proyecto que se entienda en cinco segundos, pero con ingeniería de verdad adentro: física propia, determinista y probada.",
-      en: "I wanted something anyone gets in five seconds, with real engineering inside: hand-written, deterministic, tested physics.",
+      es: "El objetivo era un proyecto comprensible en segundos y respaldado por ingeniería sólida: física propia, determinista y probada.",
+      en: "The goal was a project anyone understands in seconds, backed by solid engineering: hand-written, deterministic, tested physics.",
     },
     built: [
       {
@@ -373,15 +373,15 @@ export const projects: Project[] = [
       {
         title: { es: "Sin motor de juegos", en: "No game engine" },
         body: {
-          es: "Canvas 2D y física escrita a mano: la parte interesante queda a la vista y testeada.",
-          en: "Canvas 2D and hand-written physics: the interesting part stays visible and tested.",
+          es: "Canvas 2D y física escrita a mano: el núcleo del proyecto queda visible y testeado.",
+          en: "Canvas 2D and hand-written physics: the core of the project stays visible and tested.",
         },
       },
       {
         title: { es: "Euler semi-implícito", en: "Semi-implicit Euler" },
         body: {
-          es: "Un integrador simpléctico mantiene estables las órbitas, donde Euler explícito las hace explotar.",
-          en: "A symplectic integrator keeps orbits stable where explicit Euler makes them spiral out.",
+          es: "Un integrador simpléctico mantiene estables las órbitas, mientras que Euler explícito las vuelve inestables.",
+          en: "A symplectic integrator keeps orbits stable, whereas explicit Euler makes them unstable.",
         },
       },
       {
@@ -489,7 +489,7 @@ export const projects: Project[] = [
     color: "#38bdf8",
     year: "2026",
     tagline: {
-      es: "¿Se puede predecir el precio de un skin el día que sale?",
+      es: "¿Se puede predecir el precio de un skin el día de su lanzamiento?",
       en: "Can you predict a skin's price on release day?",
     },
     role: {
