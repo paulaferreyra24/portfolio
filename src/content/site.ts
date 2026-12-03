@@ -67,7 +67,7 @@ export const copy = {
     ],
   },
   stack: {
-    title: { es: "Con qué trabajo", en: "What I work with" },
+    title: { es: "Tecnologías", en: "Technologies" },
     groups: [
       {
         name: { es: "Frontend", en: "Frontend" },
@@ -167,8 +167,8 @@ export const copy = {
   },
   projects: {
     eyebrow: { es: "Proyectos", en: "Projects" },
-    title: { es: "No solo qué hice:", en: "Not just what I built:" },
-    titleMuted: { es: "cómo funciona.", en: "how it works." },
+    title: { es: "Qué construí", en: "What I built" },
+    titleMuted: { es: "y cómo funciona.", en: "and how it works." },
     caseStudy: { es: "Ver caso de estudio", en: "Read the case study" },
     repo: { es: "Código", en: "Code" },
     live: { es: "Ver en vivo", en: "Live" },
@@ -179,55 +179,55 @@ export const copy = {
   },
   journey: {
     eyebrow: { es: "Trayectoria", en: "Journey" },
-    title: { es: "De dónde vengo", en: "Where I come from" },
+    title: { es: "Formación y experiencia", en: "Education and experience" },
     items: [
       {
         when: "2020",
         what: {
-          es: "Empiezo Ingeniería en Sistemas de Información en la UTN Mendoza.",
-          en: "I start Information Systems Engineering at UTN Mendoza.",
+          es: "Inicio de Ingeniería en Sistemas de Información en la UTN, Facultad Regional Mendoza.",
+          en: "Started Information Systems Engineering at UTN, Mendoza Regional Faculty.",
         },
       },
       {
         when: "2022",
         what: {
-          es: "Freelance: diseño la base de datos de una academia de gimnasia. Certificación Full Stack (Egg).",
-          en: "Freelance: I design a gymnastics academy's database. Full Stack certification (Egg).",
+          es: "Desarrollo freelance: diseño de la base de datos de una academia de gimnasia. Certificación Full Stack (Egg).",
+          en: "Freelance development: database design for a gymnastics academy. Full Stack certification (Egg).",
         },
       },
       {
         when: "2023",
         what: {
-          es: "Freelance: app web completa para una cafetería, con reservas y menú. JavaScript Algorithms (freeCodeCamp).",
-          en: "Freelance: full web app for a café, with bookings and menu. JavaScript Algorithms (freeCodeCamp).",
+          es: "Desarrollo freelance: aplicación web completa para una cafetería, con reservas y gestión de menú. Certificación JavaScript Algorithms (freeCodeCamp).",
+          en: "Freelance development: full web application for a café, with bookings and menu management. JavaScript Algorithms certification (freeCodeCamp).",
         },
       },
       {
         when: "2024",
         what: {
-          es: "Meta Front-End Developer y Google Cloud Fundamentals (Coursera).",
-          en: "Meta Front-End Developer and Google Cloud Fundamentals (Coursera).",
+          es: "Certificaciones Meta Front-End Developer y Google Cloud Fundamentals (Coursera).",
+          en: "Meta Front-End Developer and Google Cloud Fundamentals certifications (Coursera).",
         },
       },
       {
         when: "2026",
         what: {
-          es: "CheatSheet, proyecto final: análisis funcional, QA y desarrollo en un equipo con GitFlow y CI.",
-          en: "CheatSheet, final-year project: functional analysis, QA and development in a team with GitFlow and CI.",
+          es: "Proyecto final CheatSheet: análisis funcional, QA y desarrollo en un equipo con GitFlow e integración continua.",
+          en: "CheatSheet final-year project: functional analysis, QA and development in a team using GitFlow and continuous integration.",
         },
       },
       {
         when: "2026",
         what: {
-          es: "Construyo Pulso y Black Hole in One, de la idea al despliegue, con decisiones documentadas.",
-          en: "I build Pulso and Black Hole in One, from idea to deploy, with documented decisions.",
+          es: "Desarrollo de Pulso y Black Hole in One, desde la concepción hasta el despliegue, con decisiones de arquitectura documentadas.",
+          en: "Built Pulso and Black Hole in One, from concept to deployment, with documented architecture decisions.",
         },
       },
       {
         when: { es: "Hoy", en: "Now" },
         what: {
-          es: "Cursado completo: me quedan 2 finales y la práctica profesional.",
-          en: "All courses done: two final exams and the internship left.",
+          es: "Cursado completo; restan dos exámenes finales y las prácticas profesionales.",
+          en: "All coursework completed; two final exams and the professional internship remaining.",
         },
       },
     ],
@@ -235,12 +235,12 @@ export const copy = {
   contact: {
     eyebrow: { es: "Contacto", en: "Contact" },
     title: {
-      es: "¿Buscan a alguien que entienda el sistema completo?",
-      en: "Looking for someone who understands the whole system?",
+      es: "¿Buscan una desarrolladora que comprenda el sistema completo?",
+      en: "Looking for a developer who understands the whole system?",
     },
     body: {
-      es: "Estoy buscando mi primer puesto como desarrolladora. Escribime y lo charlamos.",
-      en: "I'm looking for my first developer role. Write to me and let's talk.",
+      es: "Busco mi primera posición como desarrolladora. Pueden contactarme por email para conversar sobre oportunidades.",
+      en: "I am looking for my first role as a developer. Please reach out by email to discuss opportunities.",
     },
   },
   footer: {

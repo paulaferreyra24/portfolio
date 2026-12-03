@@ -44,7 +44,7 @@ const UI: Record<
   es: {
     live: "flujo de un cobro · en vivo",
     paused: "pausado",
-    hover: "pasá el mouse para pausar",
+    hover: "se pausa al pasar el cursor",
     resent: "{ui.resent}",
     steps: "Pasos del flujo",
     aria: "Flujo de un cobro en CheatSheet: Panel, API, MercadoPago, Webhook y Cobro aprobado",
@@ -52,7 +52,7 @@ const UI: Record<
   en: {
     live: "a payment's journey · live",
     paused: "paused",
-    hover: "hover to pause",
+    hover: "pauses on hover",
     resent: "resent → ignored",
     steps: "Flow steps",
     aria: "A payment in CheatSheet: dashboard, API, MercadoPago, webhook and approved charge",

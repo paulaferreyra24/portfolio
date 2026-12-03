@@ -16,7 +16,7 @@ const LINES: Record<Locale, { cmd: string; out: string }[]> = {
       cmd: "git log --oneline -1",
       out: "fix(app): start uptime at the first check",
     },
-    { cmd: "status", out: "disponible para mi primer puesto ✓" },
+    { cmd: "status", out: "disponible para nuevas oportunidades ✓" },
   ],
   en: [
     { cmd: "whoami", out: "paula ferreyra · systems engineering" },
@@ -28,7 +28,7 @@ const LINES: Record<Locale, { cmd: string; out: string }[]> = {
       cmd: "git log --oneline -1",
       out: "fix(app): start uptime at the first check",
     },
-    { cmd: "status", out: "open to my first developer role ✓" },
+    { cmd: "status", out: "open to new opportunities ✓" },
   ],
 };
 
