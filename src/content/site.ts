@@ -6,7 +6,7 @@ export const profile = {
   location: { es: "Mendoza, Argentina", en: "Mendoza, Argentina" } satisfies T,
   email: "paulaferreyra.dev@gmail.com",
   github: "https://github.com/paulaferreyra24",
-  linkedin: null as string | null, // TODO: LinkedIn profile URL
+  linkedin: "https://www.linkedin.com/in/paula-antonella-ferreyra-879983236/" as string | null,
   cv: null as string | null, // TODO: URL of the CV PDF
   portfolioRepo: null as string | null, // TODO: once the portfolio is on GitHub
 };
