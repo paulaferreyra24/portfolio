@@ -36,36 +36,6 @@ export const copy = {
       en: "Systems Engineering · Full Stack",
     },
   },
-  stats: {
-    title: { es: "En números", en: "By the numbers" },
-    items: [
-      {
-        value: "225",
-        label: { es: "tests automatizados", en: "automated tests" },
-      },
-      {
-        value: "9",
-        label: {
-          es: "decisiones de arquitectura documentadas",
-          en: "documented architecture decisions",
-        },
-      },
-      {
-        value: "3",
-        label: {
-          es: "proyectos con CI en cada cambio",
-          en: "projects with CI on every change",
-        },
-      },
-      {
-        value: "12",
-        label: {
-          es: "módulos en el sistema de mi proyecto final",
-          en: "modules in my final-year system",
-        },
-      },
-    ],
-  },
   stack: {
     title: { es: "Tecnologías", en: "Technologies" },
     groups: [
