@@ -101,7 +101,7 @@ export default async function CaseStudy({
             {project.tagline[lang]}
           </p>
           <ProjectLinks project={project} lang={lang} showCaseStudy={false} />
-          {!project.repo && (
+          {project.privateRepo && (
             <p className="text-xs text-muted">
               {copy.projects.privateRepo[lang]}
             </p>
