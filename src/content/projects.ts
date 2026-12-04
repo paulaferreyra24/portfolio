@@ -26,6 +26,8 @@ export interface Project {
   stack: TechKey[];
   shots: Shot[];
   repo: string | null;
+  /** The code cannot be published (a university project); says so instead of a link. */
+  privateRepo?: boolean;
   live: string | null;
   /** CheatSheet's cover is its animated payment flow instead of a screenshot. */
   coverIsFlow?: boolean;
@@ -166,6 +168,7 @@ export const projects: Project[] = [
     ],
     shots: [],
     repo: null,
+    privateRepo: true,
     live: "https://cheatsheet-panel.onrender.com",
     coverIsFlow: true,
   },
@@ -204,8 +207,8 @@ export const projects: Project[] = [
         en: "Alerts through a transactional outbox with retries: an alert is never lost or repeated.",
       },
       {
-        es: "Cuentas con Argon2id y sesiones guardadas solo como hash; los workspaces están aislados.",
-        en: "Accounts with Argon2id and sessions stored only as hashes; workspaces are isolated.",
+        es: "Cuentas con Argon2id, sesiones guardadas solo como hash y límites de intentos de inicio de sesión compartidos entre procesos; los workspaces están aislados.",
+        en: "Accounts with Argon2id, sessions stored only as hashes and sign-in attempt limits shared across processes; workspaces are isolated.",
       },
       {
         es: "Panel en Next.js con gráficos de latencia propios en SVG y una página de estado pública sin URLs internas.",
@@ -267,14 +270,14 @@ export const projects: Project[] = [
     ],
     results: [
       {
-        value: "164",
+        value: "180",
         label: {
           es: "tests, con integración contra PostgreSQL real",
           en: "tests, with integration against real PostgreSQL",
         },
       },
       {
-        value: "6",
+        value: "7",
         label: {
           es: "decisiones documentadas en ADRs",
           en: "decisions documented as ADRs",
@@ -323,11 +326,322 @@ export const projects: Project[] = [
       },
       {
         src: "/projects/pulso-status.png",
-        url: "pulso.app/s/paula-demo",
+        url: "pulso.app/s/acme-cloud",
         alt: { es: "Página de estado pública", en: "Public status page" },
       },
     ],
     repo: "https://github.com/paulaferreyra24/pulso",
+    live: null,
+  },
+  {
+    slug: "abacus",
+    name: "Abacus",
+    color: "#fb923c", // orange: the beads of an abacus
+    year: "2026",
+    tagline: {
+      es: "Billetera digital sobre un libro mayor de partida doble: el dinero nunca se crea ni se pierde",
+      en: "A digital wallet on a double-entry ledger: money is never created or lost",
+    },
+    role: {
+      es: "Proyecto personal · backend en Java y app web en Angular",
+      en: "Personal project · Java backend and Angular web app",
+    },
+    summary: {
+      es: "Los usuarios cargan saldo, envían dinero por alias, hacen devoluciones y descargan resúmenes mensuales; cada movimiento es un asiento que suma cero.",
+      en: "Users top up, send money by alias, refund and download monthly statements; every movement is a ledger transaction that sums to zero.",
+    },
+    problem: {
+      es: "En un sistema de pagos, los errores típicos cuestan dinero real: un doble clic que paga dos veces, dos transferencias simultáneas que dejan un saldo negativo, un centavo perdido por redondeo. Quería un núcleo de billetera donde esos errores fueran imposibles por diseño y estuvieran demostrados con tests.",
+      en: "In a payments system the usual bugs cost real money: a double click that pays twice, two simultaneous transfers that leave a balance negative, a cent lost to rounding. I wanted a wallet core where those bugs are impossible by design, and proven so by tests.",
+    },
+    built: [
+      {
+        es: "Un libro mayor de partida doble en PostgreSQL: los asientos de cada transacción suman cero y triggers rechazan cualquier UPDATE o DELETE sobre la historia.",
+        en: "A double-entry ledger in PostgreSQL: every transaction's entries sum to zero, and triggers reject any UPDATE or DELETE on history.",
+      },
+      {
+        es: "Bloqueos de filas en un orden fijo: 200 transferencias simultáneas desde una billetera con 50,00 mueven exactamente 50,00, y las transferencias cruzadas nunca se bloquean entre sí.",
+        en: "Row locks taken in a fixed order: 200 simultaneous transfers from a 50.00 wallet move exactly 50.00, and opposite transfers never deadlock.",
+      },
+      {
+        es: "Claves de idempotencia: una transferencia reintentada, o 20 copias que llegan a la vez, mueve el dinero una sola vez.",
+        en: "Idempotency keys: a retried transfer, or 20 copies arriving at once, moves the money once.",
+      },
+      {
+        es: "Devoluciones, resúmenes mensuales en CSV y una conciliación nocturna que verifica que cada saldo coincide con sus asientos.",
+        en: "Refunds, monthly CSV statements and a nightly reconciliation that checks every balance against its entries.",
+      },
+      {
+        es: "Una app web en Angular que guarda la clave de cada transferencia junto con el borrador: un doble clic o una recarga reintenta la misma transferencia.",
+        en: "An Angular web app that keeps each transfer's key with its draft: a double click or a page refresh retries the same transfer.",
+      },
+    ],
+    decisions: [
+      {
+        title: { es: "Dinero en centavos", en: "Money in cents" },
+        body: {
+          es: "Enteros con su moneda; un test de arquitectura prohíbe float y double en todo el código.",
+          en: "Integers with their currency; an architecture test bans float and double everywhere.",
+        },
+      },
+      {
+        title: { es: "Partida doble", en: "Double entry" },
+        body: {
+          es: "El saldo es consecuencia de los asientos, así que siempre se puede reconstruir y verificar.",
+          en: "A balance follows from its entries, so it can always be rebuilt and checked.",
+        },
+      },
+      {
+        title: { es: "La historia no se edita", en: "History is never edited" },
+        body: {
+          es: "Un error se corrige con una devolución vinculada, nunca por más de lo transferido, aunque compitan 30 devoluciones.",
+          en: "A mistake is corrected with a linked refund, never for more than was moved, even when 30 refunds race.",
+        },
+      },
+    ],
+    architecture: [
+      {
+        label: { es: "Clientes", en: "Clients" },
+        items: [{ es: "App Angular", en: "Angular app" }, "Swagger UI"],
+      },
+      {
+        label: { es: "API", en: "API" },
+        items: ["Spring Boot", "JWT", { es: "Idempotencia", en: "Idempotency" }],
+      },
+      {
+        label: { es: "Dominio", en: "Domain" },
+        items: [
+          { es: "Libro mayor", en: "Ledger" },
+          { es: "Dinero", en: "Money" },
+          { es: "Devoluciones", en: "Refunds" },
+        ],
+      },
+      {
+        label: { es: "Procesos", en: "Jobs" },
+        items: [
+          { es: "Conciliación", en: "Reconciliation" },
+          { es: "Resúmenes", en: "Statements" },
+        ],
+      },
+      { label: { es: "Datos", en: "Data" }, items: ["PostgreSQL", "Flyway"] },
+    ],
+    results: [
+      {
+        value: "274",
+        label: {
+          es: "tests, con integración contra PostgreSQL real y un test aleatorio de miles de operaciones",
+          en: "tests, with integration against real PostgreSQL and a randomized test of thousands of operations",
+        },
+      },
+      {
+        value: "200",
+        label: {
+          es: "transferencias simultáneas desde 50,00: se mueven exactamente 50,00",
+          en: "simultaneous transfers from 50.00: exactly 50.00 moves",
+        },
+      },
+      {
+        value: "9",
+        label: {
+          es: "decisiones documentadas en ADRs",
+          en: "decisions documented as ADRs",
+        },
+      },
+    ],
+    learned: {
+      es: "Que un test de concurrencia solo vale si falla sin la protección: al quitar el bloqueo, las 200 transferencias pasaban y los saldos dejaban de cuadrar. Así supe que el test medía lo correcto.",
+      en: "That a concurrency test only counts if it fails without the protection: with the lock removed, all 200 transfers went through and the books stopped matching. That is how I knew the test measured the right thing.",
+    },
+    stack: [
+      "java",
+      "springboot",
+      "postgresql",
+      "angular",
+      "typescript",
+      "docker",
+      "junit5",
+      "flyway",
+      "actions",
+    ],
+    shots: [
+      {
+        src: "/projects/abacus-home.png",
+        url: "abacus.app",
+        alt: {
+          es: "Inicio de Abacus con el saldo, el alias y los últimos movimientos",
+          en: "Abacus home with the balance, the alias and the latest movements",
+        },
+      },
+      {
+        src: "/projects/abacus-send.png",
+        url: "abacus.app/send",
+        alt: {
+          es: "Confirmación de una transferencia antes de enviarla",
+          en: "Confirming a transfer before it is sent",
+        },
+      },
+      {
+        src: "/projects/abacus-history.png",
+        url: "abacus.app/history",
+        alt: {
+          es: "Historial con devoluciones y resumen mensual en CSV",
+          en: "History with refunds and the monthly CSV statement",
+        },
+      },
+    ],
+    repo: null,
+    live: null,
+  },
+  {
+    slug: "trama",
+    name: "Trama",
+    color: "#f87171", // coral: sticky notes, and distinct from the other projects
+    year: "2026",
+    tagline: {
+      es: "Pizarra en tiempo real para retrospectivas: los cambios y cursores de todos aparecen al instante",
+      en: "A realtime board for retrospectives: everyone's changes and cursors appear live",
+    },
+    role: {
+      es: "Proyecto personal · TypeScript de punta a punta",
+      en: "Personal project · TypeScript end to end",
+    },
+    summary: {
+      es: "Se abre un link, se elige un nombre y se agregan, mueven, editan y votan notas con otras personas en vivo, incluso con conexiones que se cortan o un servidor que se cae.",
+      en: "Open a link, pick a name, and add, move, edit and vote on notes with others live, even through dropped connections or a crashed server.",
+    },
+    problem: {
+      es: "En una pizarra compartida lo difícil no es dibujar notas: es que diez personas editando a la vez, con redes inestables, terminen viendo exactamente el mismo tablero sin perder ni duplicar un cambio.",
+      en: "In a shared board the hard part is not drawing notes: it is making ten people editing at once, over flaky networks, end with exactly the same board without losing or doubling a change.",
+    },
+    built: [
+      {
+        es: "Un paquete de reglas puro compartido por el servidor y el navegador: el servidor ordena los cambios y cada cliente reaplica los suyos sobre ese orden.",
+        en: "A pure rules package shared by the server and the browser: the server orders changes and each client rebases its own on top of that order.",
+      },
+      {
+        es: "Cambios exactamente una vez: lo hecho sin conexión se envía al volver y nunca se aplica dos veces, aunque el primer intento haya llegado.",
+        en: "Exactly-once changes: what was done offline is sent on reconnect and never applied twice, even if the first attempt arrived.",
+      },
+      {
+        es: "Un log append-only en PostgreSQL: cada cambio se guarda antes de avisarle a nadie, y triggers rechazan ediciones, borrados y huecos.",
+        en: "An append-only log in PostgreSQL: every change is stored before anyone is told, and triggers reject edits, deletions and gaps.",
+      },
+      {
+        es: "Varias instancias detrás de un balanceador: PostgreSQL ordena cada tablero y avisa a las demás con LISTEN/NOTIFY; si una instancia se cae, sus clientes pasan a otra sin perder nada.",
+        en: "Several instances behind a load balancer: PostgreSQL orders each board and tells the others with LISTEN/NOTIFY; if an instance crashes, its clients move to another with nothing lost.",
+      },
+      {
+        es: "Presencia con cursores, votos, deshacer y rehacer, exportación a Markdown y acceso por links cuyos secretos se guardan solo como hash.",
+        en: "Presence with cursors, votes, undo and redo, Markdown export, and access by links whose secrets are stored only as hashes.",
+      },
+    ],
+    decisions: [
+      {
+        title: { es: "Secuenciador central", en: "A central sequencer" },
+        body: {
+          es: "Un orden por tablero y rebase en el cliente, en lugar de CRDTs: más simple de razonar y de testear.",
+          en: "One order per board and client-side rebase instead of CRDTs: simpler to reason about and to test.",
+        },
+      },
+      {
+        title: { es: "PostgreSQL como bus", en: "PostgreSQL as the bus" },
+        body: {
+          es: "LISTEN/NOTIFY y advisory locks en lugar de Redis: cualquier instancia sirve cualquier tablero sin un servicio más.",
+          en: "LISTEN/NOTIFY and advisory locks instead of Redis: any instance serves any board with no extra service.",
+        },
+      },
+      {
+        title: { es: "Testear rompiéndolo", en: "Test by breaking it" },
+        body: {
+          es: "Una simulación con semilla corre miles de cambios sobre redes que pierden, demoran y repiten mensajes; bugs inyectados a propósito la hacen fallar.",
+          en: "A seeded simulation runs thousands of changes over networks that drop, delay and repeat messages; bugs injected on purpose make it fail.",
+        },
+      },
+    ],
+    architecture: [
+      {
+        label: { es: "Clientes", en: "Clients" },
+        items: [{ es: "App React", en: "React app" }, "WebSocket"],
+      },
+      {
+        label: { es: "Escala", en: "Scale" },
+        items: [
+          { es: "Balanceador", en: "Load balancer" },
+          { es: "Instancias", en: "Instances" },
+        ],
+      },
+      {
+        label: { es: "Servidor", en: "Server" },
+        items: ["Fastify", { es: "Salas", en: "Rooms" }, { es: "Presencia", en: "Presence" }],
+      },
+      {
+        label: { es: "Reglas", en: "Rules" },
+        items: [
+          { es: "Tablero", en: "Board" },
+          { es: "Secuenciador", en: "Sequencer" },
+          "Rebase",
+        ],
+      },
+      { label: { es: "Datos", en: "Data" }, items: ["PostgreSQL", "LISTEN/NOTIFY"] },
+    ],
+    results: [
+      {
+        value: "320",
+        label: {
+          es: "tests: unitarios, de integración y e2e con varios navegadores y servidores que se caen",
+          en: "tests: unit, integration and end-to-end with several browsers and crashing servers",
+        },
+      },
+      {
+        value: "207 ms",
+        label: {
+          es: "p99 entre instancias con 10 tableros de 20 personas",
+          en: "p99 between instances with 10 boards of 20 people",
+        },
+      },
+      {
+        value: "10",
+        label: {
+          es: "decisiones documentadas en ADRs",
+          en: "decisions documented as ADRs",
+        },
+      },
+    ],
+    learned: {
+      es: "Que con dos servidores hay que pensar en lo que cada uno todavía no sabe: un cliente que pasaba a otra instancia recibía el tablero entero, porque esa instancia aún no había escuchado sus últimos cambios. Lo reproduje con un test de dos instancias y ahora se pone al día antes de responder.",
+      en: "That with two servers you have to think about what each one does not know yet: a client moving to another instance got the whole board, because that instance had not heard its latest changes. I reproduced it with a two-instance test, and now it catches up before answering.",
+    },
+    stack: [
+      "typescript",
+      "react",
+      "nodejs",
+      "fastify",
+      "postgresql",
+      "vite",
+      "zod",
+      "docker",
+      "vitest",
+      "actions",
+    ],
+    shots: [
+      {
+        src: "/projects/trama-board.png",
+        url: "trama.app/b/m-LKW3",
+        alt: {
+          es: "Tablero de retrospectiva con notas de colores, votos y los cursores de otras dos personas",
+          en: "A retrospective board with coloured notes, votes and two other people's cursors",
+        },
+      },
+      {
+        src: "/projects/trama-links.png",
+        url: "trama.app",
+        alt: {
+          es: "Tablero recién creado con su link de edición y su link de solo lectura",
+          en: "A new board with its edit link and its view-only link",
+        },
+      },
+    ],
+    repo: null,
     live: null,
   },
   {

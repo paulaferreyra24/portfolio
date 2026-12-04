@@ -41,11 +41,11 @@ export const copy = {
     groups: [
       {
         name: { es: "Frontend", en: "Frontend" },
-        items: ["typescript", "react", "nextjs", "tailwind"],
+        items: ["typescript", "react", "nextjs", "angular", "tailwind"],
       },
       {
         name: { es: "Backend", en: "Backend" },
-        items: ["python", "fastapi", "nodejs", "express"],
+        items: ["python", "fastapi", "java", "springboot", "nodejs", "express"],
       },
       {
         name: { es: "Datos", en: "Data" },
@@ -189,8 +189,8 @@ export const copy = {
       {
         when: "2026",
         what: {
-          es: "Desarrollo de Pulso y Black Hole in One, desde la concepción hasta el despliegue, con decisiones de arquitectura documentadas.",
-          en: "Built Pulso and Black Hole in One, from concept to deployment, with documented architecture decisions.",
+          es: "Desarrollo de Pulso, Abacus, Trama y Black Hole in One, desde la concepción hasta el despliegue, con decisiones de arquitectura documentadas.",
+          en: "Built Pulso, Abacus, Trama and Black Hole in One, from concept to deployment, with documented architecture decisions.",
         },
       },
       {

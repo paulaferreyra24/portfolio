@@ -85,8 +85,8 @@ function Visual({ project, lang }: { project: Project; lang: Locale }) {
 export function ProjectsSection({ lang }: { lang: Locale }) {
   const c = copy.projects;
   const [featured, ...rest] = projects;
-  const main = rest.slice(0, 2);
-  const small = rest.slice(2);
+  const main = rest.slice(0, 4);
+  const small = rest.slice(4);
 
   return (
     <section
