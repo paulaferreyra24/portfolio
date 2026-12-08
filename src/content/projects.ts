@@ -489,7 +489,7 @@ export const projects: Project[] = [
         },
       },
     ],
-    repo: null,
+    repo: "https://github.com/paulaferreyra24/abacus",
     live: null,
   },
   {
@@ -641,7 +641,7 @@ export const projects: Project[] = [
         },
       },
     ],
-    repo: null,
+    repo: "https://github.com/paulaferreyra24/trama",
     live: null,
   },
   {
