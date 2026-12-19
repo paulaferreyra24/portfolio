@@ -168,8 +168,8 @@ export const copy = {
       {
         when: "2023",
         what: {
-          es: "Desarrollo freelance: aplicación web completa para una cafetería, con reservas y gestión de menú. Certificación JavaScript Algorithms (freeCodeCamp).",
-          en: "Freelance development: full web application for a café, with bookings and menu management. JavaScript Algorithms certification (freeCodeCamp).",
+          es: "Certificación JavaScript Algorithms (freeCodeCamp).",
+          en: "JavaScript Algorithms certification (freeCodeCamp).",
         },
       },
       {
@@ -177,6 +177,13 @@ export const copy = {
         what: {
           es: "Certificaciones Meta Front-End Developer y Google Cloud Fundamentals (Coursera).",
           en: "Meta Front-End Developer and Google Cloud Fundamentals certifications (Coursera).",
+        },
+      },
+      {
+        when: "2025",
+        what: {
+          es: "Desarrollo freelance: aplicación web completa para una cafetería, con reservas, tarjetas de regalo y un panel para administrarlas.",
+          en: "Freelance development: full web application for a café, with bookings, gift cards and a dashboard to manage them.",
         },
       },
       {
