@@ -19,9 +19,11 @@ separate `deploy` repository.
 
 ## CV
 
-`cv/cv.es.html` is the source of `public/cv/Paula-Ferreyra-CV.pdf`, the file behind the
-"Download CV" button. Opened with `?public` it drops the phone number. To rebuild the PDF
-after editing it (Windows, Microsoft Edge; it needs internet to load the Google Fonts):
+`cv/cv.es.html` and `cv/cv.en.html` are the sources of `public/cv/Paula-Ferreyra-CV.pdf` and
+`public/cv/Paula-Ferreyra-CV-en.pdf`, the files behind the "Download CV" button on the Spanish
+and English pages. Keep both in step. Opened with `?public` they drop the phone number. To
+rebuild the Spanish PDF after editing it (Windows, Microsoft Edge; it needs internet to load
+the Google Fonts; for the English one, use `cv.en.html` and `Paula-Ferreyra-CV-en.pdf`):
 
 ```powershell
 & "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe" --headless=new --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf="$PWD\public\cv\Paula-Ferreyra-CV.pdf" "file:///$($PWD -replace '\\','/')/cv/cv.es.html?public"
