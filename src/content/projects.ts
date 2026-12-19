@@ -44,8 +44,8 @@ export const projects: Project[] = [
       en: "Automated invoicing, payments and scheduling for small businesses",
     },
     role: {
-      es: "Análisis funcional, QA y desarrollo · Proyecto final UTN · equipo",
-      en: "Functional analysis, QA and development · UTN final project · team",
+      es: "QA, Scrum Master y análisis funcional · Proyecto final UTN · equipo de 6",
+      en: "QA, Scrum Master and functional analysis · UTN final project · team of 6",
     },
     summary: {
       es: "Plataforma para PyMEs argentinas que genera links de pago, confirma los cobros sola con MercadoPago y factura en ARCA.",
@@ -169,7 +169,7 @@ export const projects: Project[] = [
     shots: [],
     repo: null,
     privateRepo: true,
-    live: "https://cheatsheet-panel.onrender.com",
+    live: null,
     coverIsFlow: true,
   },
   {

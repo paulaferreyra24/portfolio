@@ -8,7 +8,7 @@ export const profile = {
   github: "https://github.com/paulaferreyra24",
   linkedin: "https://www.linkedin.com/in/paula-antonella-ferreyra-879983236/" as string | null,
   cv: null as string | null, // TODO: URL of the CV PDF
-  portfolioRepo: null as string | null, // TODO: once the portfolio is on GitHub
+  portfolioRepo: "https://github.com/paulaferreyra24/portfolio" as string | null,
 };
 
 export const copy = {
@@ -189,8 +189,8 @@ export const copy = {
       {
         when: "2026",
         what: {
-          es: "Proyecto final CheatSheet: análisis funcional, QA y desarrollo en un equipo con GitFlow e integración continua.",
-          en: "CheatSheet final-year project: functional analysis, QA and development in a team using GitFlow and continuous integration.",
+          es: "Proyecto final CheatSheet: QA, Scrum Master y análisis funcional en un equipo de 6, con GitFlow e integración continua.",
+          en: "CheatSheet final-year project: QA, Scrum Master and functional analysis in a team of 6, using GitFlow and continuous integration.",
         },
       },
       {
@@ -203,8 +203,8 @@ export const copy = {
       {
         when: { es: "Hoy", en: "Now" },
         what: {
-          es: "Cursado completo; restan dos exámenes finales y las prácticas profesionales.",
-          en: "All coursework completed; two final exams and the professional internship remaining.",
+          es: "Cursado completo; restan dos exámenes finales y las prácticas profesionales. Egreso estimado: mayo de 2027.",
+          en: "All coursework completed; two final exams and the professional internship remaining. Expected graduation: May 2027.",
         },
       },
     ],
