@@ -212,12 +212,12 @@ export const copy = {
   contact: {
     eyebrow: { es: "Contacto", en: "Contact" },
     title: {
-      es: "¿Buscan una desarrolladora que comprenda el sistema completo?",
-      en: "Looking for a developer who understands the whole system?",
+      es: "¿Buscan a alguien que entienda el sistema completo?",
+      en: "Looking for someone who understands the whole system?",
     },
     body: {
-      es: "Busco mi primera posición como desarrolladora. Pueden contactarme por email para conversar sobre oportunidades.",
-      en: "I am looking for my first role as a developer. Please reach out by email to discuss opportunities.",
+      es: "Busco mi primer trabajo en tecnología: desarrollo de software, QA y testing, análisis funcional o bases de datos. Escríbanme por email y lo conversamos.",
+      en: "I am looking for my first job in tech: software development, QA and testing, functional analysis or databases. Email me and let's talk.",
     },
   },
   footer: {
