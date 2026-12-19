@@ -7,7 +7,11 @@ export const profile = {
   email: "paulaferreyra.dev@gmail.com",
   github: "https://github.com/paulaferreyra24",
   linkedin: "https://www.linkedin.com/in/paula-antonella-ferreyra-879983236/" as string | null,
-  cv: "/cv/Paula-Ferreyra-CV.pdf" as string | null, // built from cv/cv.es.html
+  // Built from cv/cv.es.html and cv/cv.en.html; null shows "CV coming soon".
+  cv: {
+    es: "/cv/Paula-Ferreyra-CV.pdf",
+    en: "/cv/Paula-Ferreyra-CV-en.pdf",
+  } as { es: string; en: string } | null,
   portfolioRepo: "https://github.com/paulaferreyra24/portfolio" as string | null,
 };
 

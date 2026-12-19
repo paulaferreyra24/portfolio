@@ -48,7 +48,7 @@ export function Hero({ lang }: { lang: Locale }) {
               </Link>
               {profile.cv ? (
                 <Link
-                  href={profile.cv}
+                  href={profile.cv[lang]}
                   target="_blank"
                   className="rounded-lg border border-line px-4 py-2 transition hover:border-accent"
                 >
