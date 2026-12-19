@@ -795,7 +795,7 @@ export const projects: Project[] = [
       },
     ],
     repo: "https://github.com/paulaferreyra24/black-hole-in-one",
-    live: null,
+    live: "https://black-hole-in-one.vercel.app",
   },
   {
     slug: "cs2-skins",
