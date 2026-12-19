@@ -1,13 +1,13 @@
 import type { T } from "@/i18n";
 
-/** Personal data and links. Fill the TODOs before publishing. */
+/** Personal data and links. */
 export const profile = {
   name: "Paula Ferreyra",
   location: { es: "Mendoza, Argentina", en: "Mendoza, Argentina" } satisfies T,
   email: "paulaferreyra.dev@gmail.com",
   github: "https://github.com/paulaferreyra24",
   linkedin: "https://www.linkedin.com/in/paula-antonella-ferreyra-879983236/" as string | null,
-  cv: null as string | null, // TODO: URL of the CV PDF
+  cv: "/cv/Paula-Ferreyra-CV.pdf" as string | null, // built from cv/cv.es.html
   portfolioRepo: "https://github.com/paulaferreyra24/portfolio" as string | null,
 };
 

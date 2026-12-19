@@ -16,3 +16,13 @@ npm run build
 
 `Dockerfile` builds a standalone Next.js server on :3000. The production setup lives in the
 separate `deploy` repository.
+
+## CV
+
+`cv/cv.es.html` is the source of `public/cv/Paula-Ferreyra-CV.pdf`, the file behind the
+"Download CV" button. Opened with `?public` it drops the phone number. To rebuild the PDF
+after editing it (Windows, Microsoft Edge):
+
+```powershell
+& "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe" --headless=new --no-pdf-header-footer --print-to-pdf="$PWD\public\cv\Paula-Ferreyra-CV.pdf" "file:///$($PWD -replace '\\','/')/cv/cv.es.html?public"
+```
