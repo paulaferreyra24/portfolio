@@ -5,60 +5,70 @@
 <title>Paula Antonella Ferreyra — CV</title>
 <!--
   Source of public/cv/Paula-Ferreyra-CV.pdf. The text follows the "CV Base" doc.
-  Layout: one page, one column, ATS-friendly (the classic engineering resume layout:
-  centred header, ruled section titles, title left and dates right).
+  One page, black only: Newsreader for the name, Libre Franklin for the text
+  (both from Google Fonts, loaded when the page is printed).
   Open with ?public to drop the private lines (phone) for the copy served by the site.
   Build: see "CV" in the README.
 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Newsreader:opsz,wght@16,500&display=block" rel="stylesheet">
 <style>
-  @page { size: A4; margin: 13mm 15mm 11mm; }
+  @page { size: A4; margin: 11mm 14mm 9mm; }
   * { box-sizing: border-box; }
   body {
-    margin: 0; color: #111;
-    font: 10.2pt/1.25 Calibri, Arial, sans-serif;
+    margin: 0; color: #000;
+    font: 8.8pt/1.34 "Libre Franklin", Arial, sans-serif;
   }
   a { color: inherit; text-decoration: none; }
-  header { text-align: center; margin-bottom: 4pt; }
-  h1 { font-size: 20pt; font-weight: 700; margin: 0; }
-  .tagline { margin: 1pt 0 2pt; font-size: 11pt; }
-  .contact { font-size: 9.8pt; }
-  .contact span + span::before { content: " | "; }
-  .contact a { text-decoration: underline; text-decoration-thickness: 0.4pt; text-underline-offset: 1.5pt; }
+  h1 { font: 500 23pt/1.1 Newsreader, Georgia, serif; margin: 0; letter-spacing: -0.2pt; }
+  .tagline { margin: 3pt 0 4pt; font-size: 9.6pt; font-weight: 600; text-transform: uppercase; letter-spacing: 0.3pt; }
+  .contact { font-size: 8.7pt; }
+  .contact span + span::before { content: "•"; margin: 0 6pt; font-size: 7pt; }
+  .contact a { font-weight: 600; }
+  .seek {
+    display: grid; grid-template-columns: 1.4fr 1fr; gap: 0 14pt;
+    margin: 6pt 0 0; padding: 3pt 9pt; border-left: 2pt solid #000; background: #f2f2f2;
+  }
+  .seek b { display: block; font-size: 7.4pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.9pt; }
   h2 {
-    font-size: 10.6pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6pt;
-    margin: 7pt 0 2.5pt; padding-bottom: 1pt; border-bottom: 0.7pt solid #111;
+    font-size: 8.4pt; font-weight: 700; text-transform: uppercase; letter-spacing: 1.4pt;
+    margin: 7pt 0 3pt; padding-bottom: 1.5pt; border-bottom: 0.6pt solid #000;
   }
   p { margin: 0; }
-  .entry { margin: 0 0 3pt; }
+  .entry { margin: 0 0 3.5pt; }
   .row { display: flex; justify-content: space-between; gap: 10pt; }
-  .row b { font-weight: 700; }
-  .row .r { white-space: nowrap; }
-  .sub { font-style: italic; font-size: 9.8pt; }
-  ul { margin: 1.5pt 0 0; padding-left: 13pt; }
-  li { margin: 0 0 0.6pt; font-size: 9.8pt; }
-  li::marker { font-size: 8pt; }
-  .skills p { font-size: 9.8pt; margin-bottom: 0.6pt; }
+  .row b { font-size: 9.8pt; font-weight: 600; }
+  .row .r { white-space: nowrap; font-size: 8.7pt; }
+  .sub { font-size: 8.9pt; font-style: italic; margin-top: 0.5pt; }
+  ul { margin: 2pt 0 0; padding-left: 11pt; }
+  li { margin: 0 0 0.6pt; }
+  li::marker { font-size: 7pt; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5pt 16pt; }
+  .grid2 b, .certs b { font-weight: 600; }
+  .bottom { display: grid; grid-template-columns: 2.7fr 1.15fr 1fr; gap: 0 14pt; }
+  .lang { display: flex; justify-content: space-between; }
+  .bottom p { margin-bottom: 1pt; font-size: 8.5pt; }
 </style>
 </head>
 <body>
 <header>
   <h1>Paula Antonella Ferreyra</h1>
-  <p class="tagline">Desarrolladora Full Stack · Python · Java · TypeScript · PostgreSQL</p>
-  <p class="contact">
-    <span>Mendoza, Argentina</span><span class="private">+54 9 299 409-5860</span><span><a href="mailto:paulaferreyra.dev@gmail.com">paulaferreyra.dev@gmail.com</a></span>
-  </p>
-  <p class="contact">
-    <span><a href="https://paula-ferreyra-portfolio.vercel.app">paula-ferreyra-portfolio.vercel.app</a></span><span><a href="https://github.com/paulaferreyra24">github.com/paulaferreyra24</a></span><span><a href="https://www.linkedin.com/in/paula-antonella-ferreyra-879983236/">linkedin.com/in/paula-antonella-ferreyra-879983236</a></span>
-  </p>
+  <p class="tagline">Desarrolladora Full Stack · Estudiante avanzada de Ingeniería en Sistemas</p>
+  <p class="contact"><span><a href="mailto:paulaferreyra.dev@gmail.com">paulaferreyra.dev@gmail.com</a></span><span class="private">+54 9 299 409-5860</span><span>Mendoza, Argentina</span><span><a href="https://paula-ferreyra-portfolio.vercel.app">Portfolio</a></span><span><a href="https://github.com/paulaferreyra24">GitHub</a></span><span><a href="https://www.linkedin.com/in/paula-antonella-ferreyra-879983236/">LinkedIn</a></span></p>
+  <div class="seek">
+    <p><b>Busco</b>Primer puesto como desarrolladora o PPS (200 h)</p>
+    <p><b>Modalidad</b>Presencial, híbrida o remota</p>
+  </div>
 </header>
 
 <h2>Perfil</h2>
-<p>Desarrolladora Full Stack y estudiante avanzada de Ingeniería en Sistemas de Información (UTN), con egreso estimado en mayo de 2027. Construyo sistemas completos con Python (FastAPI), Java (Spring Boot), TypeScript (Node.js, React, Next.js, Angular) y PostgreSQL, con tests automatizados, CI y decisiones de arquitectura documentadas. Busco mi primer puesto como desarrolladora o mi Práctica Profesional Supervisada.</p>
+<p>Desarrolladora Full Stack y estudiante avanzada de Ingeniería en Sistemas de Información (UTN), con egreso estimado en mayo de 2027. Construyo sistemas completos con Python (FastAPI), Java (Spring Boot), TypeScript (Node.js, React, Next.js, Angular) y PostgreSQL, con tests automatizados, CI y decisiones de arquitectura documentadas.</p>
 
 <h2>Experiencia</h2>
 <div class="entry">
-  <div class="row"><b>CheatSheet — Proyecto Final Integrador (UTN)</b><span class="r">mar. 2026 – actualidad</span></div>
-  <div class="row sub"><span>QA y Scrum Master · equipo de 6 · Python, FastAPI, PostgreSQL, Redis, Celery, Next.js, TypeScript, Docker</span><span class="r">Mendoza</span></div>
+  <div class="row"><b>QA y Scrum Master — CheatSheet, Proyecto Final Integrador</b><span class="r">mar. 2026 – actualidad</span></div>
+  <p class="sub">Universidad Tecnológica Nacional · equipo de 6 · Python, FastAPI, PostgreSQL, Redis, Celery, Next.js, TypeScript, Docker</p>
   <ul>
     <li>Plataforma para PyMEs que automatiza facturación, cobranzas y agenda, integrada con ARCA, MercadoPago y WhatsApp Business. Coordino el equipo con Scrum.</li>
     <li>Corregí 4 bugs del módulo de Cobros en frontend y backend, cada uno con su issue, rama y pull request revisado; uno dejaba activos links de pago viejos en MercadoPago.</li>
@@ -68,16 +78,16 @@
   </ul>
 </div>
 <div class="entry">
-  <div class="row"><b>Olivia Cafetería</b><span class="r">jul. – sept. 2025</span></div>
-  <div class="row sub"><span>Desarrolladora Full Stack (freelance) · Next.js, Node.js, TypeScript, Tailwind CSS, PostgreSQL</span><span class="r">Remoto</span></div>
+  <div class="row"><b>Desarrolladora Full Stack — Olivia Cafetería</b><span class="r">Freelance · jul. – sept. 2025</span></div>
+  <p class="sub">Next.js, Node.js, TypeScript, Tailwind CSS, PostgreSQL</p>
   <ul>
     <li>Desarrollé sola la aplicación web completa: reservas online, tarjetas de regalo y un panel para gestionar reservas y menú.</li>
     <li>Diseñé la base de datos relacional de productos y transacciones, con foco en seguridad y rendimiento.</li>
   </ul>
 </div>
 <div class="entry">
-  <div class="row"><b>Academia de gimnasia</b><span class="r">jun. – ago. 2022</span></div>
-  <div class="row sub"><span>Desarrolladora de Bases de Datos (freelance) · MySQL</span><span class="r">Remoto</span></div>
+  <div class="row"><b>Desarrolladora de Bases de Datos — Academia de gimnasia</b><span class="r">Freelance · jun. – ago. 2022</span></div>
+  <p class="sub">MySQL</p>
   <ul>
     <li>Diseñé la base de datos que centraliza y protege los registros de alumnos, incluidas fichas médicas.</li>
   </ul>
@@ -85,41 +95,66 @@
 
 <h2>Proyectos</h2>
 <div class="entry">
-  <div class="row"><span><b>Abacus</b> | <i>Java, Spring Boot, PostgreSQL, Angular</i></span><a class="r" href="https://github.com/paulaferreyra24/abacus">github.com/paulaferreyra24/abacus</a></div>
+  <div class="row"><b>Abacus — Billetera digital sobre un libro mayor de partida doble</b><a class="r" href="https://github.com/paulaferreyra24/abacus">github.com/paulaferreyra24/abacus</a></div>
+  <p class="sub">Java, Spring Boot, PostgreSQL, Angular</p>
   <ul>
-    <li>Billetera digital sobre un libro mayor de partida doble: cada movimiento es un asiento que suma cero y la base rechaza editar la historia.</li>
+    <li>Cada movimiento es un asiento que suma cero y la base de datos rechaza editar la historia.</li>
     <li>200 transferencias simultáneas mueven exactamente el saldo; idempotencia y conciliación nocturna. 274 tests y 9 ADRs.</li>
   </ul>
 </div>
 <div class="entry">
-  <div class="row"><span><b>Pulso</b> | <i>Python, FastAPI, PostgreSQL, Next.js, Docker</i></span><a class="r" href="https://github.com/paulaferreyra24/pulso">github.com/paulaferreyra24/pulso</a></div>
+  <div class="row"><b>Pulso — Monitoreo con páginas de estado públicas</b><a class="r" href="https://github.com/paulaferreyra24/pulso">github.com/paulaferreyra24/pulso</a></div>
+  <p class="sub">Python, FastAPI, PostgreSQL, Next.js, Docker</p>
   <ul>
-    <li>Monitoreo con páginas de estado públicas: abre un incidente solo cuando un servicio está realmente caído y avisa por email o Telegram.</li>
+    <li>Abre un incidente solo cuando un servicio está realmente caído y avisa por email o Telegram.</li>
     <li>Arquitectura hexagonal verificada en CI, PostgreSQL como cola y alertas con outbox transaccional. 180 tests y 7 ADRs.</li>
   </ul>
 </div>
 <div class="entry">
-  <div class="row"><span><b>Trama</b> | <i>TypeScript, Node.js (Fastify), WebSockets, React, PostgreSQL</i></span><a class="r" href="https://github.com/paulaferreyra24/trama">github.com/paulaferreyra24/trama</a></div>
+  <div class="row"><b>Trama — Pizarra colaborativa en tiempo real</b><a class="r" href="https://github.com/paulaferreyra24/trama">github.com/paulaferreyra24/trama</a></div>
+  <p class="sub">TypeScript, Node.js (Fastify), WebSockets, React, PostgreSQL</p>
   <ul>
-    <li>Pizarra colaborativa en tiempo real: los cambios hechos sin conexión se envían al volver y se aplican exactamente una vez.</li>
+    <li>Los cambios hechos sin conexión se envían al volver y se aplican exactamente una vez.</li>
     <li>Varias instancias coordinadas con PostgreSQL (LISTEN/NOTIFY) detrás de un balanceador. 320 tests y 10 ADRs.</li>
   </ul>
 </div>
 
-<h2>Educación</h2>
+<h2>Formación académica</h2>
 <div class="entry">
-  <div class="row"><b>Universidad Tecnológica Nacional, Facultad Regional Mendoza</b><span class="r">2020 – mayo 2027 (estimado)</span></div>
-  <div class="row sub"><span>Ingeniería en Sistemas de Información · cursado completo; restan 2 finales y la Práctica Profesional Supervisada</span></div>
+  <div class="row"><b>Ingeniería en Sistemas de Información</b><span class="r">2020 – mayo 2027 (estimado)</span></div>
+  <p class="sub">Universidad Tecnológica Nacional, Facultad Regional Mendoza · cursado completo; restan 2 finales y la PPS</p>
 </div>
 
-<h2>Habilidades</h2>
-<div class="skills">
+<h2>Habilidades técnicas</h2>
+<div class="grid2">
   <p><b>Lenguajes:</b> Python, Java, TypeScript, JavaScript, SQL</p>
-  <p><b>Frameworks:</b> FastAPI, Spring Boot, Node.js (Express, Fastify), React, Next.js, Angular, Tailwind CSS</p>
-  <p><b>Datos y DevOps:</b> PostgreSQL, MySQL, Oracle, Redis, Docker, GitHub Actions, Celery, Apache Airflow</p>
-  <p><b>Testing y prácticas:</b> Pytest, Vitest, JUnit, Testcontainers, Playwright · Scrum, GitFlow, code review, arquitectura hexagonal</p>
-  <p><b>Certificaciones:</b> Meta Front-End Developer (Coursera, 2024) · Google Cloud: Fundamentos de Cloud Computing (Coursera, 2024) · JavaScript Algorithms and Data Structures (freeCodeCamp, 2023) · Desarrolladora Full Stack (Egg, 2022)</p>
-  <p><b>Idiomas:</b> español nativo · inglés B2, First Certificate in English (Cambridge)</p>
+  <p><b>Frontend:</b> React, Next.js, Angular, Tailwind CSS</p>
+  <p><b>Backend:</b> FastAPI, Spring Boot, Node.js (Express, Fastify)</p>
+  <p><b>Datos:</b> PostgreSQL, MySQL, Oracle, Redis, Apache Airflow</p>
+  <p><b>Testing:</b> Pytest, Vitest, JUnit, Testcontainers, Playwright</p>
+  <p><b>Herramientas:</b> Git, GitHub Actions, Docker, Scrum, GitFlow</p>
+</div>
+
+<div class="bottom">
+  <div>
+    <h2>Certificaciones</h2>
+    <p><b>Meta Front-End Developer</b> · Coursera, 2024</p>
+    <p><b>Google Cloud: Fundamentos de Cloud Computing</b> · Coursera, 2024</p>
+    <p><b>JavaScript Algorithms and Data Structures</b> · freeCodeCamp, 2023</p>
+    <p><b>Desarrolladora Full Stack</b> · Egg Cooperation, 2022</p>
+  </div>
+  <div>
+    <h2>Idiomas</h2>
+    <p class="lang"><b>Español</b><span>Nativo</span></p>
+    <p class="lang"><b>Inglés</b><span>B2 · First Certificate</span></p>
+  </div>
+  <div>
+    <h2>Aptitudes</h2>
+    <p>Aprendizaje rápido</p>
+    <p>Resolución de problemas</p>
+    <p>Pensamiento analítico</p>
+    <p>Atención al detalle</p>
+  </div>
 </div>
 <script>
   if (location.search.includes("public")) {
