@@ -49,6 +49,7 @@ export function ProjectLinks({
         <Link
           href={project.live}
           target="_blank"
+          title={project.live.includes(".onrender.com") ? c.liveWakes[lang] : undefined}
           className="text-muted transition hover:text-fg"
         >
           {c.live[lang]} ↗

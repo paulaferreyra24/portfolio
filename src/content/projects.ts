@@ -331,7 +331,7 @@ export const projects: Project[] = [
       },
     ],
     repo: "https://github.com/paulaferreyra24/pulso",
-    live: null,
+    live: "https://pulso-monitor.onrender.com",
   },
   {
     slug: "abacus",
@@ -490,7 +490,7 @@ export const projects: Project[] = [
       },
     ],
     repo: "https://github.com/paulaferreyra24/abacus",
-    live: null,
+    live: "https://abacus-wallet.onrender.com",
   },
   {
     slug: "trama",
@@ -642,7 +642,7 @@ export const projects: Project[] = [
       },
     ],
     repo: "https://github.com/paulaferreyra24/trama",
-    live: null,
+    live: "https://trama-board.onrender.com",
   },
   {
     slug: "black-hole-in-one",
