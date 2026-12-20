@@ -146,6 +146,10 @@ export const copy = {
     caseStudy: { es: "Ver caso de estudio", en: "Read the case study" },
     repo: { es: "Código", en: "Code" },
     live: { es: "Ver en vivo", en: "Live" },
+    liveWakes: {
+      es: "Plan gratuito: si nadie lo usó hace un rato, tarda hasta un minuto en arrancar.",
+      en: "Free plan: if nobody used it for a while, it takes up to a minute to start.",
+    },
     privateRepo: {
       es: "Repositorio privado (proyecto de cátedra)",
       en: "Private repository (university project)",
