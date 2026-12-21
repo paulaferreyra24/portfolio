@@ -28,9 +28,8 @@ export const copy = {
   hero: {
     badge: { es: "Disponible para trabajar", en: "Open to work" },
     hello: { es: "Hola, soy Paula.", en: "Hi, I'm Paula." },
-    lineA: { es: "Diseño sistemas", en: "I design systems" },
-    lineB: { es: "y los construyo", en: "and build them" },
-    lineC: { es: "de punta a punta.", en: "end to end." },
+    lead: { es: "Del problema al", en: "From the problem to a" },
+    outcome: { es: "sistema funcionando.", en: "working system." },
     summary: {
       es: "Estudiante avanzada de Ingeniería en Sistemas de Información. Trabajo el ciclo completo de un sistema: entender el problema, modelar los datos, decidir la arquitectura, construirlo y probar que hace lo que tiene que hacer.",
       en: "Advanced Information Systems Engineering student. I work across the whole life of a system: understanding the problem, modelling the data, choosing the architecture, building it and proving it does what it should.",
@@ -49,25 +48,44 @@ export const copy = {
   },
   stack: {
     title: { es: "Tecnologías", en: "Technologies" },
-    heading: { es: "Con qué construyo", en: "What I build with" },
-    headingMuted: { es: "y dónde lo usé.", en: "and where I used it." },
+    heading: {
+      es: "Elegí un proyecto y mirá con qué lo construí.",
+      en: "Pick a project and see what it's built with.",
+    },
+    all: { es: "Todas", en: "All" },
+    technologies: { es: "tecnologías", en: "technologies" },
+    hint: {
+      es: "Tocá o pasá el mouse por una tecnología para ver en qué proyectos la usé.",
+      en: "Tap or hover a technology to see which projects use it.",
+    },
     notInProjects: { es: "Cursos", en: "Courses" },
     groups: [
       {
         name: { es: "Frontend", en: "Frontend" },
-        items: ["typescript", "react", "nextjs", "angular", "tailwind"],
+        items: ["typescript", "react", "nextjs", "angular", "tailwind", "vite"],
       },
       {
         name: { es: "Backend", en: "Backend" },
-        items: ["python", "fastapi", "java", "springboot", "nodejs", "express"],
+        items: [
+          "python",
+          "fastapi",
+          "java",
+          "springboot",
+          "nodejs",
+          "fastify",
+          "express",
+          "celery",
+          "zod",
+          "mercadopago",
+        ],
       },
       {
         name: { es: "Datos", en: "Data" },
-        items: ["postgresql", "redis", "airflow", "sklearn"],
+        items: ["postgresql", "redis", "flyway", "airflow", "sklearn"],
       },
       {
         name: { es: "Calidad y entrega", en: "Quality and delivery" },
-        items: ["pytest", "vitest", "docker", "actions"],
+        items: ["pytest", "vitest", "junit5", "docker", "actions"],
       },
     ],
   },

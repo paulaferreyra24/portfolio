@@ -97,3 +97,13 @@ h3 {
     opacity: 0;
   }
 }
+
+/* The progress line under the project chip while the stack tour runs. */
+@keyframes chip-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
