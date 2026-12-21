@@ -18,10 +18,10 @@ export function Contact({ lang }: { lang: Locale }) {
             className="glow pointer-events-none absolute inset-0"
           />
           <div className="relative">
-            <p className="font-mono text-xs tracking-wider text-highlight uppercase">
+            <p className="font-mono text-xs tracking-[0.2em] text-highlight uppercase">
               {c.eyebrow[lang]}
             </p>
-            <h2 className="mt-3 max-w-2xl text-3xl font-semibold text-balance md:text-5xl">
+            <h2 className="mt-3 max-w-3xl text-4xl font-semibold text-balance md:text-6xl">
               <WordReveal text={c.title[lang]} />
             </h2>
             <p className="mt-4 max-w-xl text-muted">{c.body[lang]}</p>

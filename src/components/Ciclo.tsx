@@ -23,10 +23,10 @@ export function Ciclo({ lang }: { lang: Locale }) {
       <div className="grid gap-12 lg:grid-cols-5">
         <div className="lg:col-span-2">
           <div className="lg:sticky lg:top-28">
-            <p className="font-mono text-xs tracking-wider text-highlight uppercase">
+            <p className="font-mono text-xs tracking-[0.2em] text-highlight uppercase">
               {a.eyebrow[lang]}
             </p>
-            <h2 className="mt-2 text-3xl font-semibold text-balance md:text-4xl">
+            <h2 className="mt-3 text-4xl font-semibold text-balance md:text-6xl">
               <WordReveal text={a.title[lang]} muted={a.titleMuted[lang]} />
             </h2>
             <p className="mt-4 max-w-md text-pretty text-muted">

@@ -39,6 +39,10 @@ export const copy = {
       es: "Ingeniería en Sistemas · Full Stack",
       en: "Systems Engineering · Full Stack",
     },
+    hint: {
+      es: "Pasá el mouse · hacé clic para enviar un pedido",
+      en: "Hover to connect · click to send a request",
+    },
   },
   stack: {
     title: { es: "Tecnologías", en: "Technologies" },

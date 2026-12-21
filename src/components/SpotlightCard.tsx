@@ -65,7 +65,7 @@ export function SpotlightCard({
       style={
         tilt ? { rotateX, rotateY, transformPerspective: 1100 } : undefined
       }
-      className={`group relative overflow-hidden rounded-2xl border border-line bg-panel transition-colors hover:border-[#43356a] ${className}`}
+      className={`group relative overflow-hidden rounded-2xl border border-line bg-panel transition-colors hover:border-[#3b3159] ${className}`}
     >
       <motion.div
         aria-hidden

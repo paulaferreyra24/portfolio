@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Violet base with an emerald highlight: it marks actions, numbers and what is live. */
-  --color-bg: #0f0a1a;
-  --color-panel: #171026;
-  --color-raised: #1e1532;
-  --color-line: #2e2347;
-  --color-fg: #f1edf8;
-  --color-muted: #a99fc0;
+  /* Near-black base with violet and an emerald highlight: emerald marks actions, numbers and what is live. */
+  --color-bg: #08070d;
+  --color-panel: #100e18;
+  --color-raised: #171423;
+  --color-line: #252135;
+  --color-fg: #f4f2f9;
+  --color-muted: #9d97b3;
   --color-accent: #a78bfa;
-  --color-accent-dim: #2a1a4d;
+  --color-accent-dim: #221640;
   --color-highlight: #34d399;
-  --color-highlight-dim: #0f2e24;
+  --color-highlight-dim: #0c261e;
   --font-sans: var(--font-geist-sans);
   --font-display: var(--font-space-grotesk);
   --font-mono: var(--font-geist-mono);
@@ -37,14 +37,6 @@ h3 {
 ::selection {
   background: var(--color-highlight);
   color: var(--color-bg);
-}
-
-.grid-bg {
-  background-image:
-    linear-gradient(to right, rgb(196 181 253 / 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(196 181 253 / 0.045) 1px, transparent 1px);
-  background-size: 48px 48px;
-  mask-image: radial-gradient(ellipse at top, black 30%, transparent 75%);
 }
 
 /* Soft colour behind the hero: violet and emerald, so the page is not monochrome. */
