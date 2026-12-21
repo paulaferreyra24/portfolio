@@ -49,25 +49,44 @@ export const copy = {
   },
   stack: {
     title: { es: "Tecnologías", en: "Technologies" },
-    heading: { es: "Con qué construyo", en: "What I build with" },
-    headingMuted: { es: "y dónde lo usé.", en: "and where I used it." },
+    heading: {
+      es: "Elegí un proyecto y mirá con qué lo construí.",
+      en: "Pick a project and see what it's built with.",
+    },
+    all: { es: "Todas", en: "All" },
+    technologies: { es: "tecnologías", en: "technologies" },
+    hint: {
+      es: "Tocá o pasá el mouse por una tecnología para ver en qué proyectos la usé.",
+      en: "Tap or hover a technology to see which projects use it.",
+    },
     notInProjects: { es: "Cursos", en: "Courses" },
     groups: [
       {
         name: { es: "Frontend", en: "Frontend" },
-        items: ["typescript", "react", "nextjs", "angular", "tailwind"],
+        items: ["typescript", "react", "nextjs", "angular", "tailwind", "vite"],
       },
       {
         name: { es: "Backend", en: "Backend" },
-        items: ["python", "fastapi", "java", "springboot", "nodejs", "express"],
+        items: [
+          "python",
+          "fastapi",
+          "java",
+          "springboot",
+          "nodejs",
+          "fastify",
+          "express",
+          "celery",
+          "zod",
+          "mercadopago",
+        ],
       },
       {
         name: { es: "Datos", en: "Data" },
-        items: ["postgresql", "redis", "airflow", "sklearn"],
+        items: ["postgresql", "redis", "flyway", "airflow", "sklearn"],
       },
       {
         name: { es: "Calidad y entrega", en: "Quality and delivery" },
-        items: ["pytest", "vitest", "docker", "actions"],
+        items: ["pytest", "vitest", "junit5", "docker", "actions"],
       },
     ],
   },
