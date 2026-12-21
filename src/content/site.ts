@@ -28,9 +28,8 @@ export const copy = {
   hero: {
     badge: { es: "Disponible para trabajar", en: "Open to work" },
     hello: { es: "Hola, soy Paula.", en: "Hi, I'm Paula." },
-    lineA: { es: "Diseño sistemas", en: "I design systems" },
-    lineB: { es: "y los construyo", en: "and build them" },
-    lineC: { es: "de punta a punta.", en: "end to end." },
+    lead: { es: "Del problema al", en: "From the problem to a" },
+    outcome: { es: "sistema funcionando.", en: "working system." },
     summary: {
       es: "Estudiante avanzada de Ingeniería en Sistemas de Información. Trabajo el ciclo completo de un sistema: entender el problema, modelar los datos, decidir la arquitectura, construirlo y probar que hace lo que tiene que hacer.",
       en: "Advanced Information Systems Engineering student. I work across the whole life of a system: understanding the problem, modelling the data, choosing the architecture, building it and proving it does what it should.",

@@ -35,9 +35,8 @@ export function Hero({ lang }: { lang: Locale }) {
           <h1 className="mt-6 text-5xl leading-[1.02] font-semibold text-balance md:text-7xl">
             {h.hello[lang]}
             <span className="block">
-              <span className="text-gradient">{h.lineA[lang]}</span>{" "}
-              <span className="text-muted">{h.lineB[lang]}</span>{" "}
-              <span className="text-fg">{h.lineC[lang]}</span>
+              <span className="text-muted">{h.lead[lang]}</span>{" "}
+              <span className="text-gradient">{h.outcome[lang]}</span>
             </span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-pretty text-muted">
