@@ -252,8 +252,8 @@ export const copy = {
       en: "Looking for someone who understands the whole system?",
     },
     body: {
-      es: "Busco mi primer trabajo en tecnología: desarrollo de software, QA y testing, análisis funcional o bases de datos. Pueden contactarme por email.",
-      en: "I am looking for my first job in tech: software development, QA and testing, functional analysis or databases. You can reach me by email.",
+      es: "Busco mi primer trabajo en tecnología: desarrollo de software, QA y testing, análisis funcional o bases de datos. Pueden contactarme por email; tengo disponibilidad inmediata y estoy en Mendoza, abierta a trabajar en modalidad presencial, híbrida o remota.",
+      en: "I am looking for my first job in tech: software development, QA and testing, functional analysis or databases. You can reach me by email; I'm available to start right away and based in Mendoza, open to on-site, hybrid or remote work.",
     },
   },
   footer: {
