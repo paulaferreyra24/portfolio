@@ -11,10 +11,10 @@ export function Journey({ lang }: { lang: Locale }) {
       className="mx-auto max-w-6xl scroll-mt-20 px-5 py-20"
     >
       <Reveal>
-        <p className="font-mono text-xs tracking-wider text-highlight uppercase">
+        <p className="font-mono text-xs tracking-[0.2em] text-highlight uppercase">
           {j.eyebrow[lang]}
         </p>
-        <h2 className="mt-2 text-3xl font-semibold md:text-4xl">
+        <h2 className="mt-3 text-4xl font-semibold md:text-6xl">
           <WordReveal text={j.title[lang]} />
         </h2>
       </Reveal>
