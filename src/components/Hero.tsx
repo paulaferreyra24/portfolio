@@ -51,13 +51,15 @@ export function Hero({ lang }: { lang: Locale }) {
               {h.ctaProjects[lang]}
             </Link>
             {profile.cv ? (
-              <Link
+              // A plain link: the CV is a file, not a page, so it must not be prefetched as a route.
+              <a
                 href={profile.cv[lang]}
                 target="_blank"
+                rel="noopener"
                 className="rounded-lg border border-line bg-bg/60 px-5 py-2.5 backdrop-blur transition hover:border-accent"
               >
                 {h.ctaCv[lang]}
-              </Link>
+              </a>
             ) : (
               <span className="rounded-lg border border-dashed border-line px-5 py-2.5 text-muted">
                 {h.cvSoon[lang]}
