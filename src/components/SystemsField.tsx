@@ -441,7 +441,7 @@ export function SystemsField({ hint }: { hint: string }) {
       {!reduce && (
         <p
           aria-hidden
-          className="pointer-events-none absolute top-24 right-5 hidden font-mono text-[11px] tracking-[0.2em] text-muted/70 uppercase md:block"
+          className="pointer-events-none absolute top-24 right-5 hidden font-mono text-[11px] tracking-[0.2em] text-muted/70 uppercase lg:block"
         >
           {hint}
         </p>
