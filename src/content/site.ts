@@ -6,13 +6,16 @@ export const profile = {
   location: { es: "Mendoza, Argentina", en: "Mendoza, Argentina" } satisfies T,
   email: "paulaferreyra.dev@gmail.com",
   github: "https://github.com/paulaferreyra24",
-  linkedin: "https://www.linkedin.com/in/paula-antonella-ferreyra-879983236/" as string | null,
+  linkedin:
+    "https://www.linkedin.com/in/paula-antonella-ferreyra-879983236/" as
+      string | null,
   // Built from cv/cv.es.html and cv/cv.en.html; null shows "CV coming soon".
   cv: {
     es: "/cv/Paula-Ferreyra-CV.pdf",
     en: "/cv/Paula-Ferreyra-CV-en.pdf",
   } as { es: string; en: string } | null,
-  portfolioRepo: "https://github.com/paulaferreyra24/portfolio" as string | null,
+  portfolioRepo: "https://github.com/paulaferreyra24/portfolio" as
+    string | null,
 };
 
 export const copy = {
@@ -46,6 +49,9 @@ export const copy = {
   },
   stack: {
     title: { es: "Tecnologías", en: "Technologies" },
+    heading: { es: "Con qué construyo", en: "What I build with" },
+    headingMuted: { es: "y dónde lo usé.", en: "and where I used it." },
+    notInProjects: { es: "Cursos", en: "Courses" },
     groups: [
       {
         name: { es: "Frontend", en: "Frontend" },

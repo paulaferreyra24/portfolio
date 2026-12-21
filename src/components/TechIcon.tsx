@@ -82,6 +82,9 @@ function color(icon: SimpleIcon): string {
   return luminance < 60 ? "#eeeaf6" : `#${hex}`;
 }
 
+/** The colour a technology's logo is drawn in, for tinting what surrounds it. */
+export const techColor = (key: TechKey) => color(ICONS[key]);
+
 export function TechIcon({
   tech,
   size = 18,
